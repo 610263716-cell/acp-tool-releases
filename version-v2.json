@@ -1,7 +1,7 @@
 {
-  "version": "V1.2.8",
-  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.8/ACP-Tool-V1.2.8.exe",
-  "notes": "1.换装对齐 ver.3.0.21 Items（S/V 布局）\n2.一般饰品 Type-Q/预言书/面甲等固有进属性对比\n3.属性戒名单与可映射差\n4.防具电路/变换/卡带细项旁路\n5.神物颜色/宠物鼓励进对比（细项诚实提示）",
-  "sha256": "ae97acc84439109f0b9b00c55ee7b85bb77779fff3c1d33dc989daaed696919e",
-  "size": 305109225
+  "version": "V1.2.9",
+  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.9/ACP-Tool-V1.2.9.exe",
+  "notes": "1.新增平衡性对比翻译（Elwiki 技能简中名/完整说明 + CoboDex 补齐）\n2.变化技能说明：35 条 /Mod 基础引用补全，[变化] 可回看基础版说明\n3.冰装部件/一件套译名对齐 CoboDex 官方中译（50+ 条，旧译名写回兼容）\n4.换装属性对比延续（S/V 布局/一般饰品/电路旁路）\n5.版本号升至 V1.2.9（ACP-Tool-V1.2.9.spec 主发版）",
+  "sha256": "0bafdcd04ece9988c8f1a1a3618ec103e0a510f46152427a8d210d2379fd71d1",
+  "size": 306271496
 }
