@@ -1,7 +1,7 @@
 {
-  "version": "V1.2.9",
-  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.9/ACP-Tool-V1.2.9.exe",
-  "notes": "1.新增平衡性对比翻译（Elwiki 技能简中名/完整说明 + CoboDex 补齐）\n2.变化技能说明：35 条 /Mod 基础引用补全，[变化] 可回看基础版说明\n3.冰装部件/一件套译名对齐 CoboDex 官方中译（50+ 条，旧译名写回兼容）\n4.换装属性对比延续（S/V 布局/一般饰品/电路旁路）\n5.版本号升至 V1.2.9（ACP-Tool-V1.2.9.spec 主发版）",
-  "sha256": "3cc78b70eb4e7998482c8d3bd999d4127610cda548abf18e2c9c504b79c91924",
-  "size": 306273004
+  "version": "V1.2.10",
+  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.10/ACP-Tool-V1.2.10.exe",
+  "notes": "1.冰装套装译名细节：套装名（数字后缀）/五件套中文显示补全\n2.魔力石来源文案：韩文残留（힘트마/칸）替换为魔力石/颗\n3.版本号升至 V1.2.10（ACP-Tool-V1.2.10.spec 主发版）",
+  "sha256": "26e1d58139f0fca8fc2b13178b298db2a98e9c54b60073fba898d97f393febdf",
+  "size": 306279410
 }
