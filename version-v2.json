@@ -1,7 +1,7 @@
 {
-  "version": "V1.2.10",
-  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.10/ACP-Tool-V1.2.10.exe",
-  "notes": "1.冰装套装译名细节：套装名（数字后缀）/五件套中文显示补全\n2.魔力石来源文案：韩文残留（힘트마/칸）替换为魔力石/颗\n3.版本号升至 V1.2.10（ACP-Tool-V1.2.10.spec 主发版）",
-  "sha256": "26e1d58139f0fca8fc2b13178b298db2a98e9c54b60073fba898d97f393febdf",
-  "size": 306279410
+  "version": "V1.2.11",
+  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.11/ACP-Tool-V1.2.11.exe",
+  "notes": "1.换装页打孔/卡带下拉补全：魔法石打孔（最多 4 条）、卡带 0–6 阶（旧百分比自动折算）、神物/精灵石按官方表限定\n2.主 ACP 引擎兼容新表键值（C6 代码系列/I34 副本名），Y12/Z15 不再 #N/A\n3.平衡公告翻译：手机端 Nexon 链接转 PC、编号量级优先板块、星期词整词翻、长句整句翻译、横幅并发下载\n4.冰装饰品按韩服首发时间排序；冷却初始化/真我假面旧译名完整描述与写回兼容\n5.版本号升至 V1.2.11（ACP-Tool-V1.2.11.spec 主发版）",
+  "sha256": "25425b53db62e8b3162b980801f7676cb8fd63453e5cef72ad540081afa27690",
+  "size": 306287911
 }
