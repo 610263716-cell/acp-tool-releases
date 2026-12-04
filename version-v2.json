@@ -1,7 +1,1 @@
-{
-  "version": "V1.2.12",
-  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.12/ACP-Tool-V1.2.12.exe",
-  "notes": "1.注册新角色 Kyrim / 三转 Exitus（中文名与技能说明待官译，装备色卡为血色）\n2.新冰装奇巧幻术加入套装排序、饰品槽和冰装推荐；槽位图标待 Elwiki 补图，暂用通用图标\n3.计算模型对齐韩服 silcalc ver.3.0.25\n4.换装对比：打孔最多 4 条；面板卡带按阶段折算进差量\n5.版本号升至 V1.2.12",
-  "sha256": "8cbff14ba8a7c2dbfec19b8f766190a7e7f53cdee4e8d1ae4649fd996838d218",
-  "size": 306296573
-}
+{"version":"V1.2.13","url":"https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.13/ACP-Tool-V1.2.13.exe","notes":"1.冰装推荐接入网页端同款拉格朗日精确寻优（ib_exact），联动暴击/极大化/固定攻与魔法石重配\n2.补齐新冰装「奇巧幻术」与新角色 Kyrim 全 16 角色×11 部位共 176 张槽位图标，并修正「魔术师纹身」脸下槽位\n3.修复换装对比开启 HP≤50% 切裤时 DPS 误报负提升、白境残留卡带抵消涅博隆全技能伤害，以及切裤超越/强烈技能伤害未在面板展示的问题\n4.修复伊芙职业冒号键冲突、旧表升新表跨模块 #N/A（含 ACP 权重全 0、占比 0/0、废弃下拉等）\n5.版本号升至 V1.2.13","sha256":"4d349a88e6f7098b29e488e4f7dd153310a0c7ac5d6f178d75cde0c42d1b34fa","size":274851380}
