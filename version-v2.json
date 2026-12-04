@@ -1,7 +1,7 @@
 {
-  "version": "V1.2.11",
-  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.11/ACP-Tool-V1.2.11.exe",
-  "notes": "1.换装页打孔/卡带下拉补全：魔法石打孔（最多 4 条）、卡带 0–6 阶（旧百分比自动折算）、神物/精灵石按官方表限定\n2.主 ACP 引擎兼容新表键值（C6 代码系列/I34 副本名），Y12/Z15 不再 #N/A\n3.平衡公告翻译：手机端 Nexon 链接转 PC、编号量级优先板块、星期词整词翻、长句整句翻译、横幅并发下载\n4.冰装饰品按韩服首发时间排序；冷却初始化/真我假面旧译名完整描述与写回兼容\n5.版本号升至 V1.2.11（ACP-Tool-V1.2.11.spec 主发版）",
-  "sha256": "25425b53db62e8b3162b980801f7676cb8fd63453e5cef72ad540081afa27690",
-  "size": 306287911
+  "version": "V1.2.12",
+  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.12/ACP-Tool-V1.2.12.exe",
+  "notes": "1.注册新角色 Kyrim / 三转 Exitus（中文名与技能说明待官译，装备色卡为血色）\n2.新冰装奇巧幻术加入套装排序、饰品槽和冰装推荐；槽位图标待 Elwiki 补图，暂用通用图标\n3.计算模型对齐韩服 silcalc ver.3.0.25\n4.换装对比：打孔最多 4 条；面板卡带按阶段折算进差量\n5.版本号升至 V1.2.12",
+  "sha256": "8cbff14ba8a7c2dbfec19b8f766190a7e7f53cdee4e8d1ae4649fd996838d218",
+  "size": 306296573
 }
