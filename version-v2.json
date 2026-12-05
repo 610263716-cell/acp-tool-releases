@@ -1,1 +1,7 @@
-{"version":"V1.2.14","url":"https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.14/ACP-Tool-V1.2.14.exe","notes":"1.同步网页端新版「魔法石插槽优化」独立页面（8部位34槽、武器/冰武单槽=防具2格、7项基准档位与逐槽镶嵌建议）\n2.魔法石插槽与冰装推荐 ib_exact 精确寻优联动，支持下衣切换双区间计算\n3.修复未完成配置恢复前关闭窗口误覆盖 session 存档的问题，优化计算后自动保存\n4.版本号升至 V1.2.14","sha256":"a3a78bc96df561f111a66d843760a1d3f7608d2e4797a3ef9d8dff6d898a83a6","size":276652335}
+{
+  "version": "V1.2.15",
+  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.15/ACP-Tool-V1.2.15.exe",
+  "notes": "1.修复旧版存档切换称号「压迫」（现名「压倒」）及早期阿特玛/药水/灵药/武器等旧译名在 V1.2.13/V1.2.14 被静默重置为未穿戴/未应用、导致实质战斗力异常偏低（约 -20%）的问题\n2.加载老存档时自动将所有已更名的下拉选项归一为当前中文名称，避免残留旧文本\n3.版本号升至 V1.2.15",
+  "sha256": "56bb989d13a08e2190b69247c1f9e083492fc198e55968c0e78620765fb41a67",
+  "size": 276654121
+}
