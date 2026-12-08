@@ -1,7 +1,7 @@
 {
-  "version": "V1.2.15",
-  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.15/ACP-Tool-V1.2.15.exe",
-  "notes": "1.修复旧版存档切换称号「压迫」（现名「压倒」）及早期阿特玛/药水/灵药/武器等旧译名在 V1.2.13/V1.2.14 被静默重置为未穿戴/未应用、导致实质战斗力异常偏低（约 -20%）的问题\n2.加载老存档时自动将所有已更名的下拉选项归一为当前中文名称，避免残留旧文本\n3.版本号升至 V1.2.15",
-  "sha256": "56bb989d13a08e2190b69247c1f9e083492fc198e55968c0e78620765fb41a67",
-  "size": 276654121
+  "version": "V1.2.16",
+  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.2.16/ACP-Tool-V1.2.16.exe",
+  "notes": "1. 换装对比「武器」详情由 1 个魔法石槽位扩展为「魔法石 1~4」，无需再到自由输入栏填写\n2. 武器详情改用 QGridLayout 自动分配标签列宽，修复长标签与下拉框嵌合重叠问题\n3. 纳入 Kyrim 41 个专属换装图标与回归校验，版本号升至 V1.2.16",
+  "sha256": "26914cdff6a61d198b8aa9e2f662b4ac24ca1a335d2ed6cea571be4aad21734a",
+  "size": 306852710
 }
