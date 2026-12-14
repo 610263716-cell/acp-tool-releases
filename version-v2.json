@@ -7,7 +7,7 @@
   "patch": {
     "version": "V1.3.5",
     "min_base_version": "V1.3.4",
-    "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.3.5/ACP-Patch-V1.3.5.zip",
+    "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.3.5/ACP-Patch-V1.3.5-r2.zip",
     "sha256": "e835710fd266464fc58a779a93118d9ed25b01eff9385e953ec61086475a6aac",
     "size": 144056
   }
