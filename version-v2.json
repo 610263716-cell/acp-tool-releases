@@ -1,7 +1,14 @@
 {
-  "version": "V1.3.5",
-  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.3.5/ACP-Tool-V1.3.5.exe",
-  "notes": "1.主界面「战斗力结果」卡在启用强弱裤时并排新增「强者 ACP / 弱者 ACP」展示\n2.假设加点支持强弱裤联动：可选「强弱裤同时生效 / 仅改强裤 / 仅改弱裤」，同步展示强裤/弱裤/合并后 ACP 对比\n3.双攻暴极优化支持强弱裤评估对象切换，并新增「合并后优化 ACP / 合并后满暴极大 ACP」结果行\n4.死龙/涅博隆变换评分支持强弱裤联动（下衣可选评强裤/评弱裤，其余部位按合并 ACP 评分）并展示三项 ACP\n5.冰装推荐启用强弱裤时直接按合并后 ACP 搜索排序\n6.修复换装对比切裤复选框残留韩文显示，并修复单文件热更新重启时的临时目录占用冲突（后续版本起支持轻量热更新）",
-  "sha256": "8d7947b5bc0481727d8f056e8a5fe0810de9eeca0c946beb8380e3880137c364",
-  "size": 221378026
+  "version": "V1.3.6",
+  "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.3.6/ACP-Tool-V1.3.6.exe",
+  "notes": "1.修复换装对比中武器强化等级（+0~+13）切换时武器攻击力与面板攻击力未变化的问题（如 +11→+12、+12→+13）\n2.按 ver.3.0.25 原表补齐断罪/魂魄/暗鬼/死龙四档武器的强化倍率、基础等级、解放阶段及强化自带词条（含 +13 暴击伤害 +10%）\n3.补齐武器「强化数值类」变换词条随强化等级自动缩放\n4.V1.3.5 用户可直接走 19 KB 轻量热更新补丁秒升，无需重下整包",
+  "sha256": "2060a479144bedde609cf13fe2b7c94ce20debdea893d698276741f563d92d40",
+  "size": 221378997,
+  "patch": {
+    "version": "V1.3.6",
+    "min_base_version": "V1.3.5",
+    "url": "https://gitcode.com/ShadowI/acp-tool-releases/releases/download/V1.3.6/ACP-Patch-V1.3.6.zip",
+    "sha256": "b0812a95c1c93859f6de9989a739f5d5a74a8f4a1ee578820b7150b5c1a2b0da",
+    "size": 19854
+  }
 }
